@@ -2,6 +2,8 @@
 
 ФИО: Эркинбеков Айман
 
+Группа: CS-32-24
+
 Вариант: B
 
 Использовал тот же [датасет Titanic с Kaggle](https://www.kaggle.com/datasets/amineipad/titanic-dataset), что и в ПР-2 и ПР-3. Копия исходного `train.csv` лежит в папке `data`.
@@ -16,6 +18,5 @@
 
 - `data/train.csv` - исходные данные;
 - `notebooks/pr5_titanic_classification.ipynb` - код, графики и выводы.
-- [Индивидуальное задание: матрица ошибок для рентген-снимков](xray_confusion_matrix.md) - вариант 13, основной уровень, отдельно от Titanic.
 
 Чтобы запустить работу, открой notebook в VS Code, выбери ядро `.venv`, затем выполни Restart и Run All. Вывод ячеек сохранён в файле.
